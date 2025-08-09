@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tetris – Canva ready</title>
+  <style>
+    /* Her ville hele CSS'en fra tidligere version ligge, uændret */
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="board-wrap">
+      <canvas id="board" width="300" height="600" aria-label="Tetris spil" role="img" tabindex="0"></canvas>
+      <div class="grid-overlay"></div>
+      <!-- Overlays som før -->
+    </div>
+    <aside class="sidebar">
+      <!-- Sidebar som før -->
+    </aside>
+  </div>
+
+  <script>
+  // Her ville hele JavaScript-koden fra tidligere version ligge uændret,
+  // med den ekstra load-event til automatisk fokus på canvas.
+
+  // Fokus for Canva/iFrame OG GitHub Pages: klik eller automatisk fokus
+  canvas.addEventListener('pointerdown', ()=> canvas.focus && canvas.focus());
+  window.addEventListener('load', () => {
+    if (canvas.focus) canvas.focus();
+  });
+
+  // Starttilstand
+  reset();
+  </script>
+</body>
+</html>
